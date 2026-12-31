@@ -2,15 +2,15 @@
 <img align="right" src="https://github.com/Rosweise/Rosweise/blob/main/boqijiang1.png" width="120"/>
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=C%2B%2B+Developer;Low-level+Programming+Enthusiast;Performance+Optimization+Specialist;Exploring+OpenCV+%26+FFmpeg" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Embedded+Software+Engineer;Inheritor+of+Old-School+Programming;C%2B%2B+%2F+Go+%2F+Java+Self-taught;Exploring+Full-Stack+Web+Development" alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
-> **Building high-performance systems, one byte at a time.**
+> **Inheritor of Old-School Programming.**
 > 
-> I am a developer passionate about low-level programming and system performance optimization. Currently, I'm diving deep into **Computer Vision**, **Multimedia Processing**, and the intricate workings of **Linux Internals**. Always eager to tackle complex technical challenges and optimize code for maximum efficiency.
+> Majoring in **Electrical Engineering and Automation** with a strong interest in **Digital and Analog Electronics**. Finding the coursework dull, I turned to computer science on my own and taught myself **C++**, **Java**, and **Go**. Currently, I work as an **Embedded Software Engineer**, and outside of work, I enjoy exploring **Frontend & Backend Web Development**.
 > 
 > Interests: Piano music, reading, and blogging.
 ---
@@ -27,7 +27,7 @@
     </tr>
     <tr>
       <td align="center">
-        <img src="https://skillicons.dev/icons?i=cpp,c,ts,python,java" height="48" alt="C/C++" />
+        <img src="https://skillicons.dev/icons?i=cpp,c,go,java,ts,python" height="48" alt="Core Languages" />
       </td>
       <td align="center">
         <img src="https://skillicons.dev/icons?i=linux,cmake,bash" height="48" alt="System and Build Tools" />
