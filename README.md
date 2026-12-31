@@ -20,25 +20,29 @@
 <div align="center">
   <table>
     <tr>
-      <th align="center">Core "Languages"</th>
-      <th align="center">IDE & Co-Pilots</th>
-      <th align="center">Reasoning & Research</th>
-      <th align="center">Daily Drivers</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" /><br/>
-        <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/openai.svg" width="40" height="40" alt="ChatGPT" /><br/>
+        <sub><b>ChatGPT</b></sub>
       </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/anthropic.svg" width="40" height="40" alt="Claude" /><br/>
+        <sub><b>Claude</b></sub>
       </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Grok%20AI-111111?style=for-the-badge&logo=x&logoColor=white" alt="Grok AI" /><br/>
-        <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logoColor=white" alt="DeepSeek" />
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/githubcopilot.svg" width="40" height="40" alt="GitHub Copilot" /><br/>
+        <sub><b>Copilot</b></sub>
       </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/%E8%B1%86%E5%8C%85-3370FF?style=for-the-badge&logoColor=white" alt="豆包" />
+      <td align="center" width="110">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/x.svg" width="40" height="40" alt="Grok AI" /><br/>
+        <sub><b>Grok AI</b></sub>
+      </td>
+      <td align="center" width="110">
+        <img src="https://www.deepseek.com/favicon.ico" width="40" height="40" alt="DeepSeek" /><br/>
+        <sub><b>DeepSeek</b></sub>
+      </td>
+      <td align="center" width="110">
+        <img src="https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/web/logo-icon.png" width="40" height="40" alt="豆包" /><br/>
+        <sub><b>豆包</b></sub>
       </td>
     </tr>
   </table>
