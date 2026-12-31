@@ -12,7 +12,7 @@
 > 
 > Majoring in **Electrical Engineering and Automation** with a strong interest in **Digital and Analog Electronics**. Finding the coursework dull, I turned to computer science on my own and taught myself **C++**, **Java**, and **Go**. Currently, I work as an **Embedded Software Engineer**, and outside of work, I enjoy exploring **Frontend & Backend Web Development**.
 > 
-> Interests: Piano music, reading, and blogging.
+> Interests: Gaming — **League of Legends** (Diamond), **CS:GO**, and **VALORANT**.
 ---
 
 ## Tech Stack & Tools
